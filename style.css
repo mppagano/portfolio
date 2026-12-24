@@ -520,6 +520,7 @@ width: 106vw; margin-left: -3vw; letter-spacing: -0.02em; white-space: nowrap; u
 
 
 .marquee {
+    margin-top: 64px;
   --gap: clamp(2.5rem, 5vw, 4.5rem);
   --duration: 28s;
   --logo-height: 28px;
