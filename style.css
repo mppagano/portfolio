@@ -500,4 +500,113 @@ width: 106vw; margin-left: -3vw; letter-spacing: -0.02em; white-space: nowrap; u
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.marquee {
+  --gap: clamp(2rem, 5vw, 4.5rem);
+  --duration: 28s;
+
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  background: #000000;
+  color: #ffffff;
+  padding-block: 1.25rem;
+  /* Fade suave nas bordas (com fallback natural em browsers antigos) */
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 8%,
+    #000 92%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 8%,
+    #000 92%,
+    transparent
+  );
+}
+
+.marquee__track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-scroll var(--duration) linear infinite;
+}
+
+.marquee:hover .marquee__track,
+.marquee:focus-within .marquee__track {
+  animation-play-state: paused;
+}
+
+.marquee__group {
+  display: flex;
+  align-items: center;
+  gap: var(--gap);
+  padding-inline-end: var(--gap);
+  margin: 0;
+  list-style: none;
+  flex-shrink: 0;
+}
+
+.marquee__item {
+  font-size: clamp(0.95rem, 1.4vw, 1.2rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0.65;
+  transition: opacity 220ms ease;
+}
+
+.marquee__item:hover {
+  opacity: 1;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee__track {
+    animation: none;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 0.75rem 1.5rem;
+    padding-inline: 1rem;
+  }
+
+  .marquee__group[aria-hidden="true"] {
+    display: none;
+  }
+}
+
+
+
+
     
