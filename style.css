@@ -75,7 +75,7 @@ font-weight: 800;
 p {
 font-family: 'Anek Latin', sans-serif;
 font-size: 18px;
-font-weight: 300;
+font-weight: 400;
 }
 
 
@@ -102,7 +102,7 @@ gap: 32px;
 }
 
 .nav-links a {
-color: #808080; text-decoration: none;
+color: #000; text-decoration: none;
 }
 
 .nav-links a:hover {
@@ -290,6 +290,7 @@ color: #000;
 
 .about-text {
 color: #000;
+font-weight: 400;
 }
 
 .social-link {
