@@ -523,7 +523,7 @@ width: 106vw; margin-left: -3vw; letter-spacing: -0.02em; white-space: nowrap; u
     margin-top: 64px;
   --gap: clamp(2.5rem, 5vw, 4.5rem);
   --duration: 28s;
-  --logo-height: 28px;
+  --logo-height: 85px;
 
   position: relative;
   overflow: hidden;
@@ -539,10 +539,10 @@ width: 106vw; margin-left: -3vw; letter-spacing: -0.02em; white-space: nowrap; u
   animation: marquee-scroll var(--duration) linear infinite;
 }
 
-.marquee:hover .marquee__track,
+/*.marquee:hover .marquee__track,
 .marquee:focus-within .marquee__track {
   animation-play-state: paused;
-}
+}*/
 
 .marquee__group {
   display: flex;
